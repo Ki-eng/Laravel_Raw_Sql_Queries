@@ -1,0 +1,62 @@
+[
+    {
+        "name": "kiran",
+        "email": "k@gmail.com",
+        "city": "1",
+        "age": "22"
+    },
+    {
+        "name": "aimun",
+        "email": "a@gmail.com",
+        "city": "3",
+        "age": "23"
+    },
+    {
+        "name": "sumbal",
+        "email": "s@gmail.com",
+        "city": "2",
+        "age": "22"
+    },
+    {
+        "name": "mehreen",
+        "email": "m@gmail.com",
+        "city": "4",
+        "age": "23"
+    },
+    {
+        "name": "faheem",
+        "email": "f@gmail.com",
+        "city": "2",
+        "age": "24"
+    },
+    {
+        "name": "waseem",
+        "email": "w@gmail.com",
+        "city": "1",
+        "age": "23"
+    },
+    {
+        "name": "saleem",
+        "email": "sa@gmail.com",
+        "city": "3",
+        "age": "25"
+    },
+    {
+        "name": "farah",
+        "email": "fa@gmail.com",
+        "city": "2",
+        "age": "24"
+    },
+    {
+        "name": "mirha",
+        "email": "mi@gmail.com",
+        "city": "4",
+        "age": "22"
+    },
+    {
+        "name": "mehmal",
+        "email": "me@gmail.com",
+        "city": "3",
+        "age": "23"
+    }
+]
